@@ -1,0 +1,152 @@
+{
+  "users": [
+  ],
+  "courses": [
+    {
+      "id": "cpp-masterclass",
+      "title": "Complete C++ Developer Masterclass",
+      "description": "Text-based C++ course with structured documentation lessons and lesson-end quizzes.",
+      "longDescription": "This course is built as a documentation-style learning path. Each lesson explains a topic in simple text, then finishes with a quiz. There are no video lessons and no course price, so students can focus on reading, understanding, and practicing.",
+      "instructor": {
+        "id": "daniel-walker",
+        "name": "Daniel Walker",
+        "role": "Senior Software Engineer",
+        "company": "Microsoft",
+        "avatar": "DW",
+        "bio": "Software engineer with 12+ years of experience building high-performance applications in C++."
+      },
+      "reviewsCount": 9820,
+      "students": 36780,
+      "duration": "24h",
+      "difficulty": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&q=80",
+      "category": "Programming",
+      "topics": [
+        "C++",
+        "OOP",
+        "STL",
+        "Pointers",
+        "Memory Management"
+      ],
+      "requirements": [
+        "Basic computer usage",
+        "Logic basics"
+      ],
+      "whatYouWillLearn": [
+        "Understand C++ syntax and program structure",
+        "Work with conditions, loops, and functions",
+        "Learn classes, objects, and constructors",
+        "Practice with documentation-driven learning and quizzes"
+      ]
+    },
+    {
+      "id": "python-masterclass",
+      "title": "Complete Python Developer Masterclass",
+      "description": "Practical Python course with text lessons, examples, and lesson-end quizzes.",
+      "longDescription": "This Python course is organized as readable documentation instead of videos. Every lesson has theory in simple language and ends with a test from 10 to 15 questions.",
+      "instructor": {
+        "id": "michael-ross",
+        "name": "Dr. Michael Ross",
+        "role": "Data Science Lead",
+        "company": "Meta",
+        "avatar": "MR",
+        "bio": "Data scientist focused on analytics, experimentation, and practical Python education."
+      },
+      "reviewsCount": 11200,
+      "students": 40250,
+      "duration": "22h",
+      "difficulty": "Beginner",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&q=80",
+      "category": "Programming",
+      "topics": [
+        "Python",
+        "Functions",
+        "Lists",
+        "Dictionaries",
+        "OOP"
+      ],
+      "requirements": [
+        "No experience required"
+      ],
+      "whatYouWillLearn": [
+        "Write basic and intermediate Python programs",
+        "Work with data structures and loops",
+        "Create functions and understand modules",
+        "Read text documentation and test your understanding"
+      ]
+    },
+    {
+      "id": "csharp-masterclass",
+      "title": "Complete C# Developer Masterclass",
+      "description": "Modern C# and .NET documentation course with quiz-based lesson endings.",
+      "longDescription": "A structured C# course where each lesson is a readable document followed by a quiz. It covers syntax, OOP, collections, and .NET fundamentals without video lessons.",
+      "instructor": {
+        "id": "emily-roberts",
+        "name": "Emily Roberts",
+        "role": "Senior Backend Engineer",
+        "company": "Amazon",
+        "avatar": "ER",
+        "bio": "Backend engineer with 9+ years of experience building scalable enterprise systems using C# and .NET."
+      },
+      "reviewsCount": 11340,
+      "students": 40120,
+      "duration": "23h",
+      "difficulty": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1200&q=80",
+      "category": "Backend Development",
+      "topics": [
+        "C#",
+        ".NET",
+        "OOP",
+        "LINQ",
+        "Collections"
+      ],
+      "requirements": [
+        "Basic programming knowledge"
+      ],
+      "whatYouWillLearn": [
+        "Understand core C# syntax",
+        "Use classes, methods, and objects",
+        "Work with collections and LINQ",
+        "Study .NET concepts with documentation lessons"
+      ]
+    },
+    {
+      "id": "java-masterclass",
+      "title": "Complete Java Developer Masterclass",
+      "description": "Java course with text documentation lessons and lesson-end tests.",
+      "longDescription": "This Java track replaces video lessons with structured reading material. Each lesson ends with a test, and larger topics include more questions.",
+      "instructor": {
+        "id": "michael-lee",
+        "name": "Michael Lee",
+        "role": "Senior Java Engineer",
+        "company": "Oracle",
+        "avatar": "ML",
+        "bio": "Java engineer with 11+ years of experience building enterprise-grade backend systems and APIs."
+      },
+      "reviewsCount": 13620,
+      "students": 48950,
+      "duration": "25h",
+      "difficulty": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&q=80",
+      "category": "Backend Development",
+      "topics": [
+        "Java",
+        "OOP",
+        "Collections",
+        "Exception Handling",
+        "Backend Basics"
+      ],
+      "requirements": [
+        "Basic programming concepts",
+        "Logical thinking"
+      ],
+      "whatYouWillLearn": [
+        "Understand Java syntax and structure",
+        "Use classes, objects, and inheritance",
+        "Work with collections and exceptions",
+        "Practice through documentation and tests"
+      ]
+    }
+  ]
+}
